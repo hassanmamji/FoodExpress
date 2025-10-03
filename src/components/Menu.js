@@ -14,7 +14,7 @@ function Menu({ addToCart }) {
     },
     { 
       name: "Cold Drink", 
-      price: 100, 
+      price: 120, 
       img: "https://thumbs.dreamstime.com/b/two-cans-world-s-most-popular-soft-drinks-coke-pepsi-poznan-pol-feb-two-cans-world-s-most-popular-soft-drinks-coca-cola-173422494.jpg" 
     },
     { 
@@ -39,9 +39,25 @@ function Menu({ addToCart }) {
     },
     {
       name: "Arabic Chicken Shawarma",
-      price: 180,
+      price: 260,
       img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQBjEtjwFi8HHXowSnOibtSfLDmGlh8DaHw&s"
+    },
+    {
+      name: "Vegetarion Omelette",
+      price: 160,
+      img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSywBJZGlS705zubsborR3c6Xj5yGDaEoY8ig&s"
+    },
+    {
+      name: "Chicken Tikka Karahi",
+      price: 1200,
+      img:"https://ticklethosetastebuds.com/wp-content/uploads/2018/11/IMG_2415-3-2B-25281-2529.jpg"
+    },
+    {
+      name: "White Chicken Tikka Karahi",
+      price: 1450,
+      img:"https://i.ytimg.com/vi/r6mWOa5wOpo/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCOxsOruvArd-qcZTkHRKpXRh36jw"
     }
+
   ];
 
   return (

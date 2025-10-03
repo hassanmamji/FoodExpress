@@ -1,25 +1,40 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import Header from "./components/Header";
+import Menu from "./components/Menu";
+import Cart from "./components/Cart";
 
 function App() {
+  const [cart, setCart] = useState([]);
+  const [total, setTotal] = useState(0);
+
+  const addToCart = (item) => {
+    setCart([...cart, item]);
+    setTotal(total + item.price);
+  };
+
+  const removeFromCart = (index) => {
+    const item = cart[index];
+    const newCart = cart.filter((_, i) => i !== index);
+    setCart(newCart);
+    setTotal(total - item.price);
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <Header />
+      <div style={{ display: "flex", gap: "20px", padding: "20px" }}>
+        <div style={{ flex: 2 }}>
+          <Menu addToCart={addToCart} />
+        </div>
+        <div style={{ flex: 1 }}>
+          <Cart cart={cart} removeFromCart={removeFromCart} total={total} />
+        </div>
+      </div>
     </div>
   );
 }
 
 export default App;
+
+
+
